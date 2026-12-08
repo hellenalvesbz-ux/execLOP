@@ -1,0 +1,11 @@
+real valor
+real valor_final
+
+ler(valor)
+
+se valor > 100.0:
+    valor_final <- valor - (valor * 0.10)
+senao:
+    valor_final <- valor - (valor * 0.05)
+
+escrever("Valor final com desconto: R$", valor_final)

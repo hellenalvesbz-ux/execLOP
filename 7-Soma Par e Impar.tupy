@@ -1,0 +1,11 @@
+inteiro num
+inteiro resultado
+
+ler(num)
+
+se (num mod 2 == 0):
+    resultado <- num + 5
+senao:
+    resultado <- num + 8
+    
+escrever(resultado)

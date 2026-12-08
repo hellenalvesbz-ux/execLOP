@@ -1,0 +1,12 @@
+logico valor1 <- falso
+logico valor2 <- verdadeiro
+
+
+se(valor1 == verdadeiro  e valor2 == verdadeiro ):
+    escrever("VERDADEIRO")
+senao:
+    se (valor1 == falso e valor2 == falso
+    escrever("FALSO")
+     senao:
+         escrever("Ambos são diferentes")
+    

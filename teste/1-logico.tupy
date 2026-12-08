@@ -1,0 +1,6 @@
+logico portaAbertaOuFechada
+
+se (portaAbertaOuFechada ==  verdadeiro):
+    escrever("Feche a porta")
+senao:
+    escrever("Abra a porta")
